@@ -4,8 +4,6 @@ Four self-contained scripts demonstrating the core spatial operations used in ge
 
 ## Setup
 
-All commands below should be run from this directory.
-
 ```bash
 # Clone the repository
 git clone git@github.com:adamhtoolwin/ships-spatial-examples.git
@@ -15,6 +13,8 @@ cd ships-spatial-examples
 git clone https://github.com/adamhtoolwin/ships-spatial-examples.git
 cd ships-spatial-examples
 ```
+
+All commands below should be run from this directory - `ships-spatial-examples`.
 
 ```bash
 # Create a virtual environment - assuming Python 3.10+ is installed
